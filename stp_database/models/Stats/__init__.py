@@ -6,6 +6,7 @@ from .spec_premium import SpecPremium
 from .questioner import QuestionerMonth, QuestionerChats
 from .sales_rg import SalesRg
 from .tutors import Tutors
+from .metrics import Metrics
 
 __all__ = [
     "HeadPremium",
@@ -17,4 +18,5 @@ __all__ = [
     "QuestionerChats",
     "SalesRg",
     "Tutors",
+    "Metrics",
 ]

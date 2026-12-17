@@ -12,7 +12,7 @@ from .questioner import (
 from stp_database.repo.Stats.head_premium import HeadPremiumRepo
 from stp_database.repo.Stats.spec_kpi import SpecKPIRepo
 from stp_database.repo.Stats.spec_premium import SpecPremiumRepo
-
+from .metrics import MetricsRepo
 
 @dataclass
 class StatsRequestsRepo:
@@ -57,3 +57,8 @@ class StatsRequestsRepo:
     def spec_month_kpi(self) -> SpecKPIRepo:
         """Инициализация репозитория SpecKPIRepo с сессией для работы с месячными показателями специалистов."""
         return SpecKPIRepo(self.session, SpecMonthKPI)
+
+    @property
+    def metrics(self) -> MetricsRepo:
+        """Репозиторий метрик сервисов."""
+        return MetricsRepo(self.session)
